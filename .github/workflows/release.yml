@@ -1,0 +1,72 @@
+# Assembla, firma (firma locale ad-hoc), prova e pubblica FerroGest quando cambia VERSION.
+# Qui c'è solo il programma compilato, nessun sorgente. Gira su un Mac di GitHub (gratis per repo pubbliche).
+name: Release
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: release
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: App firmata
+        run: |
+          V="$(tr -d ' \r\n' < VERSION)"; echo "V=$V" >> "$GITHUB_ENV"
+          mkdir -p out root/Applications
+          A=root/Applications/FerroGest.app/Contents
+          mkdir -p "$A/MacOS" "$A/Resources"
+          cp build/FerroGest-macos-arm64 "$A/MacOS/FerroGest"; chmod +x "$A/MacOS/FerroGest"
+          cp build/mac/Info.plist "$A/Info.plist"; cp build/mac/FerroGest.icns "$A/Resources/"
+          xattr -cr root/Applications/FerroGest.app
+          codesign --force --deep --sign - root/Applications/FerroGest.app
+          codesign --verify --deep --strict --verbose=2 root/Applications/FerroGest.app
+          cp build/FerroGest-macos-arm64 out/ && codesign --force --sign - out/FerroGest-macos-arm64
+      - name: Prova di avvio su Mac vero (avvio, risposta, clic sul Dock)
+        run: |
+          L=~/Library/Application\ Support/FerroGest/ferrogest.log
+          sudo cp -R root/Applications/FerroGest.app /Applications/
+          open -a /Applications/FerroGest.app
+          ok=0; for i in $(seq 1 25); do sleep 1; curl -fs http://127.0.0.1:8440/api/ping && { ok=1; break; }; done
+          echo
+          [ $ok = 1 ] || { echo "::error::non risponde"; cat "$HOME/Library/Application Support/FerroGest/ferrogest.log"; exit 1; }
+          sleep 3; pgrep -f FerroGest.app/Contents/MacOS/FerroGest || { echo "::error::chiuso dopo l'avvio"; exit 1; }
+          open -a /Applications/FerroGest.app; sleep 4
+          cat "$HOME/Library/Application Support/FerroGest/ferrogest.log"
+          grep -q "barra dei menu pronta" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::icona in alto non creata"; exit 1; }
+          grep -q "finestra pronta" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::la finestra dell'app non si apre"; exit 1; }
+          grep -q "riapertura dal Dock" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::il clic sul Dock non apre niente"; exit 1; }
+          pkill -f FerroGest.app/Contents/MacOS/FerroGest; sleep 1
+          sudo rm -rf /Applications/FerroGest.app "$HOME/Library/Application Support/FerroGest"
+      - name: Installatore Windows (NSIS)
+        run: |
+          brew install makensis >/dev/null
+          W=$(mktemp -d); cp build/FerroGest-windows-amd64.exe "$W/FerroGest.exe"; cp build/windows/* "$W/"
+          (cd "$W" && makensis -V2 -DVERSION="$V" installer.nsi) && cp "$W/FerroGest-Setup.exe" out/
+          cp build/FerroGest-windows-amd64.exe out/
+      - name: Installatore .pkg
+        run: |
+          pkgbuild --analyze --root root comp.plist
+          plutil -replace 0.BundleIsRelocatable -bool NO comp.plist
+          pkgbuild --root root --component-plist comp.plist --scripts build/mac/scripts \
+            --identifier it.iu1mvi.ferrogest --version "$V" --install-location / comp.pkg
+          productbuild --package comp.pkg out/FerroGest-Installer.pkg
+          (cd out && shasum -a 256 * > SHA256SUMS.txt)
+      - name: Release (resta solo l'ultima)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete "v$V" --yes --cleanup-tag 2>/dev/null || true
+          gh release create "v$V" out/* --target "$GITHUB_SHA" --title "FerroGest $V" \
+            --notes "FerroGest $V per Mac con chip Apple: scarica e apri FerroGest-Installer.pkg. Si aggiorna da solo. © Enrico Migliorati IU1MVI - tutti i diritti riservati.
+
+          Windows 10/11: scarica e apri FerroGest-Setup.exe."
+          for t in $(gh release list --limit 100 --json tagName -q '.[].tagName'); do
+            [ "$t" != "v$V" ] && gh release delete "$t" --yes --cleanup-tag || true
+          done

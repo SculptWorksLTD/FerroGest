@@ -1,0 +1,6 @@
+#!/bin/bash
+# chiude FerroGest se è acceso (anche copie vecchie fuori da Applicazioni)
+pkill -f "FerroGest.app/Contents/MacOS/FerroGest" 2>/dev/null
+pkill -x FerroGest 2>/dev/null
+sleep 1
+exit 0

@@ -1,0 +1,16 @@
+FERROGEST per Windows 10 e 11
+Gestionale d'officina con preventivo immediato AutoSculpt
+(c) Enrico Migliorati IU1MVI - tutti i diritti riservati
+
+INSTALLAZIONE
+1. Doppio clic su FerroGest-Setup.exe e segui l'installazione.
+   Se Windows mostra "PC protetto": Ulteriori informazioni -> Esegui comunque.
+2. Finita l'installazione si apre la finestra di FerroGest.
+
+USO
+- Prima cosa: Impostazioni -> Listino prezzi, con i vostri prezzi veri.
+- Ogni mattina: pagina Oggi (chi richiamare, cosa ordinare, cosa pubblicare).
+- Per aprirlo: icona sul Desktop o nel menu Start. Chiudendo la finestra FerroGest si chiude.
+- PDF dei preventivi, DXF e file per il sito: cartella Documenti/FerroGest.
+- Impostazioni -> Aggiornamenti: versione installata, ultima versione, avanzamento.
+- Guida completa dentro l'app: pagina Guida.

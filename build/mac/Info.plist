@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>FerroGest</string>
+  <key>CFBundleDisplayName</key><string>FerroGest</string>
+  <key>CFBundleIdentifier</key><string>it.iu1mvi.ferrogest</string>
+  <key>CFBundleExecutable</key><string>FerroGest</string>
+  <key>CFBundleIconFile</key><string>FerroGest</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>1.0.0</string>
+  <key>CFBundleVersion</key><string>1.0.0</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>LSUIElement</key><true/>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSHumanReadableCopyright</key><string>© Enrico Migliorati IU1MVI - tutti i diritti riservati</string>
+</dict>
+</plist>

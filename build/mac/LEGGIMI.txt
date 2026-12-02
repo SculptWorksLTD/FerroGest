@@ -1,0 +1,19 @@
+FERROGEST per Mac (chip Apple M1/M2/M3/M4)
+Gestionale d'officina con preventivo immediato AutoSculpt
+(c) Enrico Migliorati IU1MVI - tutti i diritti riservati
+
+INSTALLAZIONE
+1. Doppio clic su FerroGest-Installer.pkg e segui l'installazione.
+   La prima volta il Mac puo' dire che non puo' verificarlo: Impostazioni di Sistema
+   -> Privacy e sicurezza -> in fondo "Apri comunque", poi di nuovo doppio clic.
+2. Finita l'installazione si apre la finestra di FerroGest.
+   Parte da solo (in sottofondo) ogni volta che accendi il Mac.
+
+USO
+- Prima cosa: Impostazioni -> Listino prezzi, con i vostri prezzi veri.
+- Ogni mattina: pagina Oggi (chi richiamare, cosa ordinare, cosa pubblicare).
+- Chiudere la finestra non spegne FerroGest: per riaprirla icona nel Dock / Launchpad
+  oppure icona in alto vicino all'orologio -> Apri. Per uscire: Cmd+Q.
+- PDF dei preventivi, DXF e file per il sito: cartella Documenti/FerroGest.
+- Impostazioni -> Aggiornamenti: versione installata, ultima versione, avanzamento.
+- Guida completa dentro l'app: pagina Guida.
