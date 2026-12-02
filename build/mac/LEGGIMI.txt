@@ -25,6 +25,10 @@ COSA FA (in breve)
 - Fatture e documenti: fattura elettronica (file XML da caricare su "Fatture e
   Corrispettivi"), DDT, scadenzario incassi con solleciti, ordini ai fornitori,
   magazzino con certificati 3.1, manutenzioni dei cancelli, rottame, numeri.
+  Prima di creare il file controlla i dati come lo SdI (partita IVA, codice
+  fiscale, IBAN, aliquote, natura IVA) per evitare gli scarti.
+- Ri.Ba.: termini di pagamento per cliente (anche fine mese) e file CBI per
+  l'home banking (Fatture e documenti -> Incassi).
 - Officina dal telefono: Impostazioni -> Officina dal telefono (PIN per persona).
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
 - Copie di sicurezza: Impostazioni -> scegliere una seconda cartella (disco esterno
