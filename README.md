@@ -1,7 +1,9 @@
 # FerroGest
 
 Gestionale d'officina per la carpenteria metallica: **ricerca clienti** (aziende da contattare, telefonate, visite, lettere e scheda aziendale in PDF),
-**preventivi da AutoSculpt 3D**, lavorazioni con ore e materiale da ordinare, clienti, **sito vetrina con blog e social**, richieste e pubblicità, promemoria automatici.
+**preventivi da AutoSculpt 3D e dal disegno**, lavorazioni con ore, carico di lavoro e posa, **fattura elettronica, DDT e scadenzario incassi**,
+ordini ai fornitori e magazzino con certificati 3.1, manutenzioni dei cancelli, **officina dal telefono** (timbrature, foto, note),
+clienti, **sito vetrina con blog e social**, richieste e pubblicità, numeri dell'officina e promemoria automatici.
 
 **Scarica:** dalla pagina [Releases](../../releases/latest)
 - Mac (chip Apple): `FerroGest-Installer.pkg`
