@@ -30,6 +30,8 @@ COSA FA (in breve)
   programma propone le fatture pagate da confermare.
 - Officina dal telefono: Impostazioni -> Officina dal telefono (PIN per persona).
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
+  Ore, note e fasi segnate dal telefono non si perdono anche se in ufficio
+  il lavoro e' aperto; le timbrature dimenticate accese compaiono in Oggi.
 - Copie di sicurezza: Impostazioni -> scegliere una seconda cartella (disco esterno
   o cartella sincronizzata).
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
