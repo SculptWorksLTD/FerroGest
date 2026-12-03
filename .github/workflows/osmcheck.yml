@@ -1,0 +1,12 @@
+name: osmcheck
+on: { push: { branches: [osmtest] } }
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          for u in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
+            echo "== $u"; curl -s -m 180 -A "FerroGest-test" -w "\nHTTP %{http_code}\n" --data-urlencode "data@.github/osmq.txt" "$u" -o out.json | tail -1
+            python3 -c "import json,collections;d=json.load(open('out.json'));e=d['elements'];print(len(e),'elementi');c=collections.Counter(k+'='+v for x in e for k,v in x.get('tags',{}).items() if k in ('shop','craft','office','amenity','tourism','man_made','industrial','landuse'));print(c.most_common(25));print([x['tags'].get('name') for x in e[:15]])" || head -c 600 out.json
+          done
