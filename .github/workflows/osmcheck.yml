@@ -6,7 +6,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
-          for u in https://overpass-api.de/api/interpreter https://overpass.kumi.systems/api/interpreter https://overpass.private.coffee/api/interpreter; do
-            echo "== $u"; curl -s -m 180 -A "FerroGest-test" -w "\nHTTP %{http_code}\n" --data-urlencode "data@.github/osmq.txt" "$u" -o out.json | tail -1
-            python3 -c "import json,collections;d=json.load(open('out.json'));e=d['elements'];print(len(e),'elementi');c=collections.Counter(k+'='+v for x in e for k,v in x.get('tags',{}).items() if k in ('shop','craft','office','amenity','tourism','man_made','industrial','landuse'));print(c.most_common(25));print([x['tags'].get('name') for x in e[:15]])" || head -c 600 out.json
+          for u in https://overpass-api.de/api/interpreter https://lz4.overpass-api.de/api/interpreter https://z.overpass-api.de/api/interpreter https://maps.mail.ru/osm/tools/overpass/api/interpreter https://overpass.osm.jp/api/interpreter https://overpass.private.coffee/api/interpreter https://overpass.kumi.systems/api/interpreter; do
+            echo "== $u"
+            curl -s -m 60 -A "FerroGest-test" -w " HTTP %{http_code}\n" --data-urlencode 'data=[out:json];node["amenity"="townhall"](around:3000,45.4337,8.7380);out center 5;' "$u" -o s.json; head -c 300 s.json | tr '\n' ' '; echo
+            curl -s -m 180 -A "FerroGest-test" -w " HTTP %{http_code}\n" --data-urlencode "data@.github/osmq.txt" "$u" -o out.json
+            python3 -c "import json,collections;d=json.load(open('out.json'));e=d['elements'];print(len(e),'elementi');c=collections.Counter(k+'='+v for x in e for k,v in x.get('tags',{}).items() if k in ('shop','craft','office','amenity','tourism','man_made','industrial','landuse'));print(c.most_common(25));print([x['tags'].get('name') for x in e[:20]])" 2>/dev/null || (sed 's/<[^>]*>//g' out.json | grep -v '^\s*$' | head -8)
           done
