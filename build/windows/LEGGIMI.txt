@@ -24,6 +24,13 @@ COSA FA (in breve)
   Ricerca automatica delle aziende in zona (OpenStreetMap, una volta alla
   settimana, senza caricare file) oppure importazione da CSV/Excel.
 - Materiale da stampare: QR recensioni, cartello di cantiere, cartello sculture.
+- Tabella di marcia: piano di rilancio e liste ordinati per tempo necessario
+  (prima le cose da 10 minuti), settimana per settimana con le ore che avete.
+- Liste di controllo nei lavori (posa, consegna, chiusura), anche dal telefono.
+- SAL con ritenuta di garanzia e recupero anticipo; conferma d'ordine da firmare.
+- Documenti per le imprese (DURC, visura, polizza, attestati) in una cartella ZIP.
+- Prezzi chiesti a piu' fornitori; ferie, assenze e festivita' nel carico di lavoro.
+- Inventario di fine anno per il commercialista; clienti da risentire.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
 - Lavorazioni: fasi, ore, carico di lavoro, posa e cantieri, sopralluogo, qualita'.
 - Fatture e documenti: fattura elettronica (file XML da caricare su "Fatture e
