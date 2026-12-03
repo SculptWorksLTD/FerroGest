@@ -33,7 +33,7 @@ jobs:
           grep -q "barra dei menu pronta" "$L" || { echo "::error::icona in alto non creata su Intel"; exit 1; }
   release:
     needs: intel
-    runs-on: macos-latest
+    runs-on: macos-15
     steps:
       - uses: actions/checkout@v4
       - name: App firmata
