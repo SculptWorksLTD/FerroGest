@@ -16,7 +16,11 @@ USO
 - Guida completa dentro l'app: pagina Guida.
 
 COSA FA (in breve)
-- Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami.
+- Tre linee da subito: Casa, Industria e Sculture (piano di rilancio con voci
+  che si spuntano da sole, numeri per linea, pagina Sculture nel sito).
+- Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami;
+  lettere diverse per industria, imprese/tecnici e Comuni/locali (sculture).
+- Materiale da stampare: QR recensioni, cartello di cantiere, cartello sculture.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
 - Lavorazioni: fasi, ore, carico di lavoro, posa e cantieri, sopralluogo, qualita'.
 - Fatture e documenti: fattura elettronica (file XML da caricare su "Fatture e

@@ -12,7 +12,27 @@ concurrency:
   group: release
   cancel-in-progress: false
 jobs:
+  intel:
+    # prova di avvio su un Mac Intel (la parte x86_64 dell'app, la stessa che gira su Catalina); se non parte non si pubblica
+    runs-on: macos-15-intel
+    steps:
+      - uses: actions/checkout@v4
+      - name: Avvio su Mac Intel
+        run: |
+          A=/tmp/FerroGest.app/Contents; mkdir -p "$A/MacOS" "$A/Resources"
+          lipo -create build/FerroGest-macos-arm64 build/FerroGest-macos-amd64 -output "$A/MacOS/FerroGest"; chmod +x "$A/MacOS/FerroGest"
+          cp build/mac/Info.plist "$A/Info.plist"; cp build/mac/FerroGest.icns "$A/Resources/"
+          codesign --force --deep --sign - /tmp/FerroGest.app
+          sudo cp -R /tmp/FerroGest.app /Applications/
+          uname -m; sw_vers; open -a /Applications/FerroGest.app
+          L="$HOME/Library/Application Support/FerroGest/ferrogest.log"
+          ok=0; for i in $(seq 1 40); do sleep 1; curl -fs http://127.0.0.1:8440/api/ping && { ok=1; break; }; done
+          echo; sleep 4; cat "$L" || true
+          [ $ok = 1 ] || { echo "::error::non risponde su Intel"; exit 1; }
+          pgrep -f FerroGest.app/Contents/MacOS/FerroGest || { echo "::error::chiuso dopo l'avvio su Intel"; exit 1; }
+          grep -q "barra dei menu pronta" "$L" || { echo "::error::icona in alto non creata su Intel"; exit 1; }
   release:
+    needs: intel
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,12 +42,14 @@ jobs:
           mkdir -p out root/Applications
           A=root/Applications/FerroGest.app/Contents
           mkdir -p "$A/MacOS" "$A/Resources"
-          cp build/FerroGest-macos-arm64 "$A/MacOS/FerroGest"; chmod +x "$A/MacOS/FerroGest"
+          # un solo programma per tutti i Mac: chip Apple + Intel (anche Catalina 10.15)
+          lipo -create build/FerroGest-macos-arm64 build/FerroGest-macos-amd64 -output "$A/MacOS/FerroGest"; chmod +x "$A/MacOS/FerroGest"
+          lipo -info "$A/MacOS/FerroGest"
           cp build/mac/Info.plist "$A/Info.plist"; cp build/mac/FerroGest.icns "$A/Resources/"
           xattr -cr root/Applications/FerroGest.app
           codesign --force --deep --sign - root/Applications/FerroGest.app
           codesign --verify --deep --strict --verbose=2 root/Applications/FerroGest.app
-          cp build/FerroGest-macos-arm64 out/ && codesign --force --sign - out/FerroGest-macos-arm64
+          cp build/FerroGest-macos-arm64 build/FerroGest-macos-amd64 out/ && codesign --force --sign - out/FerroGest-macos-arm64 && codesign --force --sign - out/FerroGest-macos-amd64
       - name: Prova di avvio su Mac vero (avvio, risposta, clic sul Dock)
         run: |
           L=~/Library/Application\ Support/FerroGest/ferrogest.log
@@ -64,7 +86,7 @@ jobs:
         run: |
           gh release delete "v$V" --yes --cleanup-tag 2>/dev/null || true
           gh release create "v$V" out/* --target "$GITHUB_SHA" --title "FerroGest $V" \
-            --notes "FerroGest $V per Mac con chip Apple: scarica e apri FerroGest-Installer.pkg. Si aggiorna da solo. © Enrico Migliorati IU1MVI - tutti i diritti riservati.
+            --notes "FerroGest $V per Mac (chip Apple e Intel, da macOS 10.15 Catalina in poi): scarica e apri FerroGest-Installer.pkg. Si aggiorna da solo. © Enrico Migliorati IU1MVI - tutti i diritti riservati.
 
           Windows 10/11: scarica e apri FerroGest-Setup.exe."
           for t in $(gh release list --limit 100 --json tagName -q '.[].tagName'); do

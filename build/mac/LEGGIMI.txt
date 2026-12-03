@@ -1,4 +1,4 @@
-FERROGEST per Mac (chip Apple M1/M2/M3/M4)
+FERROGEST per Mac (chip Apple M1/M2/M3/M4 e Mac Intel, da macOS 10.15 Catalina in poi)
 Gestionale d'officina con preventivo immediato AutoSculpt
 (c) Enrico Migliorati IU1MVI - tutti i diritti riservati
 
@@ -6,6 +6,7 @@ INSTALLAZIONE
 1. Doppio clic su FerroGest-Installer.pkg e segui l'installazione.
    La prima volta il Mac puo' dire che non puo' verificarlo: Impostazioni di Sistema
    -> Privacy e sicurezza -> in fondo "Apri comunque", poi di nuovo doppio clic.
+   Su Catalina (10.15): Preferenze di Sistema -> Sicurezza e privacy -> Generali -> "Apri comunque".
 2. Finita l'installazione si apre la finestra di FerroGest.
    Parte da solo (in sottofondo) ogni volta che accendi il Mac.
 
@@ -19,7 +20,11 @@ USO
 - Guida completa dentro l'app: pagina Guida.
 
 COSA FA (in breve)
-- Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami.
+- Tre linee da subito: Casa, Industria e Sculture (piano di rilancio con voci
+  che si spuntano da sole, numeri per linea, pagina Sculture nel sito).
+- Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami;
+  lettere diverse per industria, imprese/tecnici e Comuni/locali (sculture).
+- Materiale da stampare: QR recensioni, cartello di cantiere, cartello sculture.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
 - Lavorazioni: fasi, ore, carico di lavoro, posa e cantieri, sopralluogo, qualita'.
 - Fatture e documenti: fattura elettronica (file XML da caricare su "Fatture e

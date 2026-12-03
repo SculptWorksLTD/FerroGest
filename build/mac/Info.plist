@@ -8,9 +8,9 @@
   <key>CFBundleExecutable</key><string>FerroGest</string>
   <key>CFBundleIconFile</key><string>FerroGest</string>
   <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleShortVersionString</key><string>1.9.15</string>
-  <key>CFBundleVersion</key><string>1.9.15</string>
-  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>CFBundleShortVersionString</key><string>1.9.16</string>
+  <key>CFBundleVersion</key><string>1.9.16</string>
+  <key>LSMinimumSystemVersion</key><string>10.15</string>
   <key>LSUIElement</key><true/>
   <key>NSHighResolutionCapable</key><true/>
   <key>NSHumanReadableCopyright</key><string>© Enrico Migliorati IU1MVI - tutti i diritti riservati</string>
