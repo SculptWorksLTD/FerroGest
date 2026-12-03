@@ -29,7 +29,7 @@ COSA FA (in breve)
   fiscale, IBAN, aliquote, natura IVA) per evitare gli scarti.
 - Ri.Ba.: termini di pagamento per cliente (anche fine mese) e file CBI per
   l'home banking (Fatture e documenti -> Incassi).
-- Estratto conto: si importa il file della banca (CSV o CAMT.053) e il
+- Estratto conto: si importa il file della banca (CSV, Excel o CAMT.053) e il
   programma propone le fatture pagate da confermare.
 - Officina dal telefono: Impostazioni -> Officina dal telefono (PIN per persona).
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
