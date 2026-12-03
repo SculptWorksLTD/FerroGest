@@ -64,6 +64,9 @@ jobs:
           grep -q "barra dei menu pronta" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::icona in alto non creata"; exit 1; }
           grep -q "finestra pronta" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::la finestra dell'app non si apre"; exit 1; }
           grep -q "riapertura dal Dock" "$HOME/Library/Application Support/FerroGest/ferrogest.log" || { echo "::error::il clic sul Dock non apre niente"; exit 1; }
+          # ricerca automatica di aziende su OpenStreetMap (internet vero): non blocca la release, ma si vede nel registro
+          curl -s -m 200 -w " HTTP %{http_code}" -X POST -H "X-FG: 1" -H "Content-Type: application/json" -d '{"sectors":["comuni","vivai-giardini"],"km":15}' http://127.0.0.1:8440/api/prospect/search \
+            && echo || echo "::warning::ricerca OpenStreetMap non riuscita"
           pkill -f FerroGest.app/Contents/MacOS/FerroGest; sleep 1
           sudo rm -rf /Applications/FerroGest.app "$HOME/Library/Application Support/FerroGest"
       - name: Installatore Windows (NSIS)

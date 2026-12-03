@@ -24,6 +24,8 @@ COSA FA (in breve)
   che si spuntano da sole, numeri per linea, pagina Sculture nel sito).
 - Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami;
   lettere diverse per industria, imprese/tecnici e Comuni/locali (sculture).
+  Ricerca automatica delle aziende in zona (OpenStreetMap, una volta alla
+  settimana, senza caricare file) oppure importazione da CSV/Excel.
 - Materiale da stampare: QR recensioni, cartello di cantiere, cartello sculture.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
 - Lavorazioni: fasi, ore, carico di lavoro, posa e cantieri, sopralluogo, qualita'.
