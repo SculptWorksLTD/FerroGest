@@ -38,6 +38,8 @@ COSA FA (in breve)
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
   Ore, note e fasi segnate dal telefono non si perdono anche se in ufficio
   il lavoro e' aperto; le timbrature dimenticate accese compaiono in Oggi.
+  Dal telefono si puo' spuntare "E' un problema da sistemare": la nota
+  diventa una non conformita' del lavoro.
 - Copie di sicurezza: Impostazioni -> scegliere una seconda cartella (disco esterno
   o cartella sincronizzata).
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
