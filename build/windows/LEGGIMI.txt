@@ -37,6 +37,9 @@ COSA FA (in breve)
   il lavoro e' aperto; le timbrature dimenticate accese compaiono in Oggi.
   Dal telefono si puo' spuntare "E' un problema da sistemare": la nota
   diventa una non conformita' del lavoro.
+  Senza Wi-Fi note e foto restano sul telefono e partono da sole dopo.
+  Per le pose il telefono mostra indirizzo con mappa e cosa caricare.
+- Clienti da un altro programma: Clienti -> Importa clienti (CSV o Excel).
 - Copie di sicurezza: Impostazioni -> scegliere una seconda cartella (disco esterno
   o cartella sincronizzata).
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
