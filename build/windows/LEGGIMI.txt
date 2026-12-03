@@ -28,6 +28,8 @@ COSA FA (in breve)
   l'home banking (Fatture e documenti -> Incassi).
 - Estratto conto: si importa il file della banca (CSV, Excel o CAMT.053) e il
   programma propone le fatture pagate da confermare.
+- Clienti doppi: FerroGest avvisa; con "Unisci un doppione" due schede
+  diventano una (preventivi, lavori e fatture compresi).
 - Officina dal telefono: Impostazioni -> Officina dal telefono (PIN per persona).
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
   Ore, note e fasi segnate dal telefono non si perdono anche se in ufficio
