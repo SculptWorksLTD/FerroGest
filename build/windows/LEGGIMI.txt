@@ -21,7 +21,8 @@ COSA FA (in breve)
 - Lavorazioni: fasi, ore, carico di lavoro, posa e cantieri, sopralluogo, qualita'.
 - Fatture e documenti: fattura elettronica (file XML da caricare su "Fatture e
   Corrispettivi"), DDT, scadenzario incassi con solleciti, ordini ai fornitori,
-  magazzino con certificati 3.1, manutenzioni dei cancelli, rottame, numeri.
+  magazzino con certificati 3.1, manutenzioni dei cancelli (registro PDF e
+  fattura della visita), rottame, numeri.
   Prima di creare il file controlla i dati come lo SdI (partita IVA, codice
   fiscale, IBAN, aliquote, natura IVA) per evitare gli scarti.
 - Ri.Ba.: termini di pagamento per cliente (anche fine mese) e file CBI per
