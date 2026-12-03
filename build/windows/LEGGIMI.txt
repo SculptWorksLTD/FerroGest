@@ -20,6 +20,7 @@ COSA FA (in breve)
   che si spuntano da sole, numeri per linea, pagina Sculture nel sito).
 - Ricerca clienti: aziende da contattare, telefonate, visite, lettere, richiami;
   lettere diverse per industria, imprese/tecnici e Comuni/locali (sculture).
+  Telefono, email e persona si scrivono a mano nella scheda o nella finestra «Esito».
   Ricerca automatica delle aziende in zona (OpenStreetMap, una volta alla
   settimana, senza caricare file) oppure importazione da CSV/Excel.
 - Materiale da stampare: QR recensioni, cartello di cantiere, cartello sculture.
