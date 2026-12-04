@@ -36,6 +36,7 @@ COSA FA (in breve)
 - Solleciti di pagamento e dei preventivi per email anche da soli (da accendere).
 - Manutenzioni dal telefono (visita fatta con firma, fattura proposta in Oggi).
 - Tabellone per lo schermo dell'officina (lavori per fase, chi lavora, settimana).
+- Schermi touch delle postazioni: disegno quotato, 3D da girare con le dita, distinta, note e file del lavoro (PDF, foto, STL/OBJ/GLB).
 - Richieste dal sito anche con foto; prezzi del materiale dalle fatture dei fornitori.
 - Preventivo online: il cliente sceglie le voci facoltative e accetta dal sito.
 - Pagina «a che punto è il lavoro» per il cliente, aggiornata da sola.
