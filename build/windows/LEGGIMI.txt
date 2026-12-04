@@ -33,6 +33,9 @@ COSA FA (in breve)
 - Inventario di fine anno per il commercialista; clienti da risentire.
 - Email dal programma (Impostazioni > Email): preventivi, ordini ai fornitori,
   fatture di cortesia e documenti per le imprese partono con il PDF allegato.
+- Solleciti di pagamento e dei preventivi per email anche da soli (da accendere).
+- Preventivo online: il cliente sceglie le voci facoltative e accetta dal sito.
+- Pagina «a che punto è il lavoro» per il cliente, aggiornata da sola.
 - Agenda con ferie, assenze e compiti con una data; tempo di risposta alle richieste in Numeri.
 - Resoconto della settimana e controllo dei tempi del listino sui lavori veri.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
