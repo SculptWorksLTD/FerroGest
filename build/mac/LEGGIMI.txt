@@ -40,6 +40,7 @@ COSA FA (in breve)
 - Solleciti di pagamento e dei preventivi per email anche da soli (da accendere).
 - Manutenzioni dal telefono (visita fatta con firma, fattura proposta in Oggi).
 - Tabellone per lo schermo dell'officina (lavori per fase, chi lavora, settimana).
+- Richieste dal sito anche con foto; prezzi del materiale dalle fatture dei fornitori.
 - Preventivo online: il cliente sceglie le voci facoltative e accetta dal sito.
 - Pagina «a che punto è il lavoro» per il cliente, aggiornata da sola.
 - Agenda con ferie, assenze e compiti con una data; tempo di risposta alle richieste in Numeri.
