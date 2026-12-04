@@ -39,6 +39,8 @@ COSA FA (in breve)
   fatture di cortesia e documenti per le imprese partono con il PDF allegato.
 - Solleciti di pagamento e dei preventivi per email anche da soli (da accendere).
 - Manutenzioni dal telefono (visita fatta con firma, fattura proposta in Oggi).
+- Negozio online: prodotti al pezzo, tubi e profili al metro tagliati su misura, dropshipping (ordine al fornitore
+  con l'indirizzo del cliente, anche per email da solo quando l'ordine è pagato).
 - Tabellone per lo schermo dell'officina (lavori per fase, chi lavora, settimana).
 - Schermi touch delle postazioni: disegno quotato, 3D da girare con le dita, distinta, note e file del lavoro (PDF, foto, STL/OBJ/GLB).
   Va bene anche un Raspberry Pi con uno schermo touch: il comando da incollare nel suo Terminale
