@@ -44,6 +44,10 @@ COSA FA (in breve)
 - Richieste dal sito anche con foto; prezzi del materiale dalle fatture dei fornitori.
 - Preventivo online: il cliente sceglie le voci facoltative e accetta dal sito.
 - Pagina «a che punto è il lavoro» per il cliente, aggiornata da sola.
+- Sito sull'hosting One.com: FerroGest lo carica con SFTP (Sito -> Pubblicazione -> One.com),
+  prova prima su un sottodominio, poi mette da parte il WordPress di adesso (si puo' rimettere).
+- Pagina Sicurezza: controlli automatici di dominio, posta (SPF, DMARC), lucchetto e WordPress,
+  regole di protezione per WordPress con un tasto, lista delle cose da fare a mano e piano in PDF.
 - Agenda con ferie, assenze e compiti con una data; tempo di risposta alle richieste in Numeri.
 - Resoconto della settimana e controllo dei tempi del listino sui lavori veri.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
