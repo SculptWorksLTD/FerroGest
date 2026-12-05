@@ -48,6 +48,8 @@ COSA FA (in breve)
   prova prima su un sottodominio, poi mette da parte il WordPress di adesso (si puo' rimettere).
 - Pagina Sicurezza: controlli automatici di dominio, posta (SPF, DMARC), lucchetto e WordPress,
   regole di protezione per WordPress con un tasto, lista delle cose da fare a mano e piano in PDF.
+- Google: i vecchi indirizzi del sito WordPress rimandano da soli alle pagine nuove (301), mappa del sito
+  con le date, un solo indirizzo per pagina, pagine compresse; la prova sul sottodominio non viene indicizzata.
 - Agenda con ferie, assenze e compiti con una data; tempo di risposta alle richieste in Numeri.
 - Resoconto della settimana e controllo dei tempi del listino sui lavori veri.
 - Preventivi (anche da AutoSculpt 3D e dal disegno, con piu' quantita', revisioni e voci facoltative fuori dal totale).
