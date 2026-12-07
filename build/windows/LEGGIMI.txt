@@ -66,6 +66,13 @@ COSA FA (in breve)
   programma propone le fatture pagate da confermare.
 - Clienti doppi: FerroGest avvisa; con "Unisci un doppione" due schede
   diventano una (preventivi, lavori e fatture compresi).
+- Aspetto del sito: Sito, blog e social -> Aspetto (modelli). Si carica uno
+  ZIP con un tema HTML (comprato o fatto da un grafico partendo dal "modello
+  d'esempio"); FerroGest tiene i suoi testi e le sue pagine e cambia solo la
+  grafica. Si guarda l'anteprima, "Usa questo", poi Pubblica.
+- Mandare un lavoro a una persona: nella scheda del lavoro "Manda il lavoro a".
+  Lo vede per primo sul telefono ("per te") e sul suo tablet: in Impostazioni
+  -> Officina dal telefono c'e' l'indirizzo del tablet di ogni persona.
 - Piu' computer con gli stessi dati: Impostazioni -> Altri computer e utenti.
   Sul computer dell'ufficio si crea un utente (nome utente e password) per
   ogni persona e si accende "Collega altri computer". Sugli altri computer,
