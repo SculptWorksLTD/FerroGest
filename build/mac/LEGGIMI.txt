@@ -70,6 +70,15 @@ COSA FA (in breve)
   programma propone le fatture pagate da confermare.
 - Clienti doppi: FerroGest avvisa; con "Unisci un doppione" due schede
   diventano una (preventivi, lavori e fatture compresi).
+- Piu' computer con gli stessi dati: Impostazioni -> Altri computer e utenti.
+  Sul computer dell'ufficio si crea un utente (nome utente e password) per
+  ogni persona e si accende "Collega altri computer". Sugli altri computer,
+  nello stesso riquadro: "Cerca in rete", si controlla che il codice sia
+  uguale a quello dell'ufficio, si entra con nome utente e password.
+  Tutti lavorano sugli stessi clienti, preventivi, lavori e fatture; i PDF
+  arrivano sul computer di chi li crea. Il computer dell'ufficio deve restare
+  acceso con FerroGest aperto; la prima volta chiede se consentire le
+  connessioni in arrivo: rispondere si'.
 - Officina dal telefono: Impostazioni -> Officina dal telefono (PIN per persona).
   La prima volta il computer chiede se consentire le connessioni: rispondere si'.
   Ore, note e fasi segnate dal telefono non si perdono anche se in ufficio
