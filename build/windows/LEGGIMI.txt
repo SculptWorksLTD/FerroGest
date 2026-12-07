@@ -66,6 +66,14 @@ COSA FA (in breve)
   programma propone le fatture pagate da confermare.
 - Clienti doppi: FerroGest avvisa; con "Unisci un doppione" due schede
   diventano una (preventivi, lavori e fatture compresi).
+- Modificare il sito: Sito, blog e social -> Pagine (modifica). Si sceglie la
+  pagina e si scrive direttamente sopra (grassetto, titoli, elenchi,
+  collegamenti, foto); titolo e descrizione per Google a parte. "+ Pagina
+  nuova" aggiunge una pagina (anche nel menu). Poi Pubblica.
+- Disegni ai tablet: nella scheda del lavoro "Disegni ai tablet": si carica il
+  PDF (o foto, modello 3D), si sceglie a chi, "Manda ai tablet". Sul tablet
+  compare l'avviso e il disegno si apre a tutto schermo. Il tablet guarda
+  soltanto: non puo' cambiare dati ne' impostazioni.
 - Aspetto del sito: Sito, blog e social -> Aspetto (modelli). Si carica uno
   ZIP con un tema HTML (comprato o fatto da un grafico partendo dal "modello
   d'esempio"); FerroGest tiene i suoi testi e le sue pagine e cambia solo la
