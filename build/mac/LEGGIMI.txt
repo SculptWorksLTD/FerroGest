@@ -22,6 +22,9 @@ USO (dalla 2.0)
   computer che non si addormenta, stampante, aggiornamenti e sito.
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
+- Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
+  (stampante di etichette di rete o PDF A4). Disegni con le revisioni: in officina solo l'ultima approvata.
+  Cancelli automatici: registro con targa, forze e fascicolo PDF (modello da far verificare).
 - Telefoni: PIN con i tasti grandi; nel lavoro Inizio/Fine, Foto, Vedi disegno,
   C'e' un problema, Materiale finito. Senza rete tutto resta sul telefono e parte dopo.
 
