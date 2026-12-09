@@ -25,6 +25,13 @@ USO (dalla 2.0)
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
   (stampante di etichette di rete o PDF A4). Disegni con le revisioni: in officina solo l'ultima approvata.
   Cancelli automatici: registro con targa, forze e fascicolo PDF (modello da far verificare).
+- Controlli di qualita': liste che bloccano il passaggio alla fase dopo, "Non va" = non conformita',
+  azione correttiva con verifica. Centri di lavoro (costo all'ora, ore al giorno, fermi) e cicli standard.
+- Persone (corsi, visita medica, DPI, lavori in quota) controllate alla data della posa; macchine e
+  strumenti con fermi e tarature; rifiuti con codice EER, formulario e quarta copia.
+- Fatture con bonus casa (ritenuta della banca come credito), previsione di cassa a 13 settimane.
+- EN 1090 (spenta di serie): saldatori ISO 9606-1, WPS, classe di esecuzione, modello della
+  dichiarazione di prestazione. Si accende solo con la certificazione del controllo di produzione.
 - Telefoni: PIN con i tasti grandi; nel lavoro Inizio/Fine, Foto, Vedi disegno,
   C'e' un problema, Materiale finito. Senza rete tutto resta sul telefono e parte dopo.
 
