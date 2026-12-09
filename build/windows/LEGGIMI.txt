@@ -7,6 +7,24 @@ INSTALLAZIONE
    Se Windows mostra "PC protetto": Ulteriori informazioni -> Esegui comunque.
 2. Finita l'installazione si apre la finestra di FerroGest.
 
+USO (dalla 2.0)
+- Prima volta: pagina Oggi -> "Primo avvio -> Comincia": dati dell'azienda (anche presi
+  da una fattura elettronica gia' emessa), persone con il PIN, prezzi veri, clienti, lavori.
+  Per far vedere il programma senza dati veri: "carica i dati di prova" (si tolgono con un tasto).
+- Menu: Oggi, Preventivi, Lavori, Magazzino e acquisti, Clienti e fornitori,
+  Fatture e pagamenti, Impostazioni; sotto "Clienti e sito"; in fondo Controllo e Guida.
+- Preventivi -> "Nuovo preventivo": cancello, ringhiera, inferriata, recinzione, scala,
+  pensilina; prezzo a ore + materiale, a peso o a metro; margine e prima consegna subito.
+- Controllo: semafori per archivio, copie, disco, rete, firewall, telefoni e tablet,
+  computer che non si addormenta, stampante, aggiornamenti e sito.
+- Durante l'installazione Windows chiede il permesso di aprire le porte 8441-8443
+  solo sulle reti private (telefoni, tablet, altri computer): rispondete Si'.
+  Se la rete dell'officina e' segnata come "pubblica", Controllo -> "Rendi privata questa rete".
+- L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
+  e' in OneDrive, Dropbox, iCloud o su un disco di rete.
+- Telefoni: PIN con i tasti grandi; nel lavoro Inizio/Fine, Foto, Vedi disegno,
+  C'e' un problema, Materiale finito. Senza rete tutto resta sul telefono e parte dopo.
+
 USO
 - Prima cosa: Impostazioni -> Listino prezzi, con i vostri prezzi veri.
 - Ogni mattina: pagina Oggi (chi richiamare, cosa ordinare, cosa pubblicare).
