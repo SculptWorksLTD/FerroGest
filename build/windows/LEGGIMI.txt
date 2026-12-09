@@ -67,8 +67,6 @@ COSA FA (in breve)
   con l'indirizzo del cliente, anche per email da solo quando l'ordine è pagato).
 - Tabellone per lo schermo dell'officina (lavori per fase, chi lavora, settimana).
 - Schermi touch delle postazioni: disegno quotato, 3D da girare con le dita, distinta, note e file del lavoro (PDF, foto, STL/OBJ/GLB).
-  Va bene anche un Raspberry Pi con uno schermo touch: il comando da incollare nel suo Terminale
-  è in Impostazioni → Officina dal telefono (si accende da solo sulla postazione).
 - Richieste dal sito anche con foto; prezzi del materiale dalle fatture dei fornitori.
 - Preventivo online: il cliente sceglie le voci facoltative e accetta dal sito.
 - Pagina «a che punto è il lavoro» per il cliente, aggiornata da sola.
