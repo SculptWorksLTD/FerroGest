@@ -44,6 +44,18 @@ USO (dalla 2.0)
 - Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
 - Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
 - 2.9.0: programma riorganizzato dentro (file piu' piccoli), nessun cambio nell'uso.
+- 2.12.0: CANTIERE: patente a crediti (crediti e controlli), POS semplificato del cantiere, tesserini di riconoscimento,
+  documenti per entrare in cantiere con quello che manca o scade (elenco modificabile), rapportini giornalieri della
+  posa firmati dal telefono, verbali di cantiere, posizioni P1, P2... dal preventivo spuntate al montaggio, subappaltatori,
+  distinta di montaggio, dettatura e disegno sulle foto dal telefono. FISCO: autofatture e integrazioni (TD16-TD19, tabella
+  modificabile), bozza di F24 dall'IVA (codici da far confermare al commercialista), link e QR per pagare la fattura o il
+  saldo del lavoro (carta con Stripe o bonifico), dati ENEA dei lavori con detrazione. CANCELLI: prove di forza, registro
+  telecomandi, guasti e configurazioni, contatore indicativo delle manovre con il limite preso dal manuale, quote di
+  montaggio dei motori a battente dalla tabella del costruttore. OFFICINA: taglio laser fuori (DXF controllati e puliti),
+  vetri e pannelli a misura con ordine separato, arco da calandrare (raggio e sviluppo), listini a griglia dei fornitori,
+  fermi macchina con i motivi, controlli periodici delle macchine, giorni delle lavorazioni esterne nella data promessa,
+  richieste da email e chat del sito, semaforo delle saldature EN 1090, serramenti: dichiarazione di prestazione solo con le
+  prove di tipo del laboratorio e rapporto di posa. Tutti i modelli di documenti sono da far confermare.
 - 2.11.0: casella «Urgente» nei lavori; Carico di lavoro con la fine prevista di ogni lavoro e Oggi che avvisa chi
   rischia il ritardo; ore probabili dei preventivi inviati nel carico; soglia di sicurezza della cassa; misure con
   tolleranza nelle liste di controllo (es. «Altezza [mm 2000 ±5]», anche dal telefono); righe «scegline una» nel
