@@ -47,6 +47,10 @@ USO (dalla 2.0)
 - Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
 - Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
 - 2.9.0: programma riorganizzato dentro (file piu' piccoli), nessun cambio nell'uso.
+- 2.10.0: le ricevute dello SdI si leggono da sole dalla casella PEC (server di posta in arrivo in Impostazioni; la casella
+  non viene toccata). Oggi dice quali fatture alla PA sono da firmare e, quando c'e' il file firmato, propone di mandarle.
+  Numeri -> «Preventivo contro realta'»: con le fatture del materiale assegnate ai lavori FerroGest propone anche di
+  correggere il costo del materiale per ogni tipo di lavoro.
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
