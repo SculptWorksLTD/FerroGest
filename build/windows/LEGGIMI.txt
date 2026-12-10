@@ -44,6 +44,13 @@ USO (dalla 2.0)
 - Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
 - Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
 - 2.9.0: programma riorganizzato dentro (file piu' piccoli), nessun cambio nell'uso.
+- 2.11.0: casella «Urgente» nei lavori; Carico di lavoro con la fine prevista di ogni lavoro e Oggi che avvisa chi
+  rischia il ritardo; ore probabili dei preventivi inviati nel carico; soglia di sicurezza della cassa; misure con
+  tolleranza nelle liste di controllo (es. «Altezza [mm 2000 ±5]», anche dal telefono); righe «scegline una» nel
+  preventivo libero; il preventivo online dice se il cliente l'ha aperto e permette di chiedere una modifica;
+  EN 1090: niente saldature con patentino scaduto, certificati 3.1 mancanti tra i problemi del lavoro.
+  ACCESSO: dalla 2.11 FerroGest si apre solo con nome utente e password. Al primo avvio si crea chi amministra e
+  compare un codice di recupero: scrivetelo su carta, serve se dimenticate la password.
 - 2.10.0: le ricevute dello SdI si leggono da sole dalla casella PEC (server di posta in arrivo in Impostazioni; la casella
   non viene toccata). Oggi dice quali fatture alla PA sono da firmare e, quando c'e' il file firmato, propone di mandarle.
   Numeri -> «Preventivo contro realta'»: con le fatture del materiale assegnate ai lavori FerroGest propone anche di
