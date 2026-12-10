@@ -43,6 +43,7 @@ USO (dalla 2.0)
   scarto, mancata consegna, esito dell'ente) lette da file o dalla cartella. Configurazione da far verificare al commercialista.
 - Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
 - Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
+- 2.9.0: programma riorganizzato dentro (file piu' piccoli), nessun cambio nell'uso.
 - Durante l'installazione Windows chiede il permesso di aprire le porte 8441-8443
   solo sulle reti private (telefoni, tablet, altri computer): rispondete Si'.
   Se la rete dell'officina e' segnata come "pubblica", Controllo -> "Rendi privata questa rete".

@@ -46,6 +46,7 @@ USO (dalla 2.0)
   scarto, mancata consegna, esito dell'ente) lette da file o dalla cartella. Configurazione da far verificare al commercialista.
 - Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
 - Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
+- 2.9.0: programma riorganizzato dentro (file piu' piccoli), nessun cambio nell'uso.
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
