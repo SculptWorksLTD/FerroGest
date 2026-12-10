@@ -32,6 +32,11 @@ USO (dalla 2.0)
   FerroGest dice quanto e' aumentato il ferro e quanto margine si perde. Inferriata apribile con prezzo a metro proprio.
 - Acconto in euro sui lavori a consuntivo. Bonus casa nel preventivo ai privati: promemoria del bonifico parlante e
   fattura gia' pronta con la ritenuta (modello da far confermare al commercialista).
+- Fatture alla Pubblica Amministrazione: FerroGest prepara il file FPA12 (Codice Ufficio di 6 caratteri, CIG, CUP,
+  ordine, scissione dei pagamenti); va firmato con la firma digitale (.p7m) e poi caricato o mandato all'intermediario.
+- Preventivo a un ente: offerta per affidamento diretto (CIG, durata, pagamento a 30 giorni, conto dedicato); avviso sopra
+  i 5.000 euro (MEPA). Testo di modello da far confermare all'ente e al commercialista. Sul sito: pagina «Per i Comuni e le scuole».
+- Recensioni Google: qualche giorno dopo la richiesta Oggi ricorda di guardarle; FerroGest prepara la bozza della risposta.
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
