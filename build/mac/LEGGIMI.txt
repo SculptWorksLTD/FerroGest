@@ -20,6 +20,18 @@ USO (dalla 2.0)
   pensilina; prezzo a ore + materiale, a peso o a metro; margine e prima consegna subito.
 - Controllo: semafori per archivio, copie, disco, rete, firewall, telefoni e tablet,
   computer che non si addormenta, stampante, aggiornamenti e sito.
+  Stampante di etichette: "Stampa una prova" dice se e' pronta (carta, testina, pausa).
+  Notifiche: "Manda una prova". Con altri computer collegati: quanti e quando visti.
+- Settimana di prova vera (Controllo -> Inizia da oggi): FerroGest conta da solo preventivi,
+  lavori fino alla fattura, timbrature dal telefono, fattura accettata dallo SdI (pulsante
+  "Accettata dallo SdI" nella fattura), estratto conto letto e copia esterna provata.
+- Canone di manutenzione dei cancelli (scheda dell'impianto): ogni anno Oggi propone la fattura del canone.
+- Oggi mette prima i soldi grossi e mostra l'importo di ogni avviso. Solleciti alle aziende e alla PA con i 40 euro
+  forfettari del D.Lgs. 231/2002 (Impostazioni; da far confermare al commercialista).
+- Scheda del cliente e preventivo: preventivi vinti su fatti e margine medio. Preventivo con piu' di 30 giorni: all'Accettato
+  FerroGest dice quanto e' aumentato il ferro e quanto margine si perde. Inferriata apribile con prezzo a metro proprio.
+- Acconto in euro sui lavori a consuntivo. Bonus casa nel preventivo ai privati: promemoria del bonifico parlante e
+  fattura gia' pronta con la ritenuta (modello da far confermare al commercialista).
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
@@ -89,8 +101,10 @@ COSA FA (in breve)
   fiscale, IBAN, aliquote, natura IVA) per evitare gli scarti.
 - Ri.Ba.: termini di pagamento per cliente (anche fine mese) e file CBI per
   l'home banking (Fatture e documenti -> Incassi).
+  Prima di salvarlo FerroGest rilegge il file come la banca (righe, totale, conteggi).
 - Estratto conto: si importa il file della banca (CSV, Excel o CAMT.053) e il
   programma propone le fatture pagate da confermare.
+  Si vedono le prime righe lette: date, importi e segni devono essere come in banca.
 - Clienti doppi: FerroGest avvisa; con "Unisci un doppione" due schede
   diventano una (preventivi, lavori e fatture compresi).
 - Modificare il sito (come Elementor): Sito, blog e social -> Pagine
