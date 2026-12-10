@@ -37,6 +37,15 @@ USO (dalla 2.0)
 - Preventivo a un ente: offerta per affidamento diretto (CIG, durata, pagamento a 30 giorni, conto dedicato); avviso sopra
   i 5.000 euro (MEPA). Testo di modello da far confermare all'ente e al commercialista. Sul sito: pagina «Per i Comuni e le scuole».
 - Recensioni Google: qualche giorno dopo la richiesta Oggi ricorda di guardarle; FerroGest prepara la bozza della risposta.
+- Chiudi il lavoro (scheda del lavoro): controlli finali, consegnato, verbale, foto sul sito, richiesta di recensione e
+  fattura di saldo in un passo.
+- Numeri -> «Preventivo contro realta'»: dopo 20 lavori consegnati FerroGest propone di correggere le ore del listino per
+  ogni tipo di lavoro (si conferma con un clic).
+- Inventario dal telefono: Magazzino -> Inventario, foto del QR dell'etichetta e quantita' contata.
+- Fattura elettronica: invio allo SdI con la PEC o nella cartella del programma dell'intermediario; ricevute (consegna,
+  scarto, mancata consegna, esito dell'ente) lette da file o dalla cartella. Configurazione da far verificare al commercialista.
+- Pacchetto per il commercialista con riepilogo IVA, incassi e pagamenti. Riassunto della sera per email (Impostazioni).
+- Amministratori di condominio: un cliente «amministratore» con i suoi condomini (codice fiscale, indirizzo, storico).
 - L'archivio deve stare sul disco del computer: FerroGest non parte se la sua cartella
   e' in OneDrive, Dropbox, iCloud o su un disco di rete.
 - Magazzino: Materiale, Consumabili (scorta minima), Ordini, Fornitori; etichette con il QR
