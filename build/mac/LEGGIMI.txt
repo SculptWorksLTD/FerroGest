@@ -187,3 +187,28 @@ COSA FA (in breve)
   o cartella sincronizzata).
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
+
+NOVITÀ 2.13 — INTELLIGENZA ARTIFICIALE
+- Impostazioni → AI: tre fonti nell'ordine che volete (questo computer con Ollama, il computer dell'AI dell'officina in rete, online con Gemini o un altro servizio).
+- La prima volta FerroGest propone la taglia adatta al computer (Grande, Media, Piccola o nessuna) e dice cosa si perde con ognuna.
+- «Solo locale»: niente va su internet. Altrimenti si sceglie funzione per funzione cosa può andare online.
+- L'AI propone, una persona conferma; i prezzi li calcola sempre FerroGest. Senza AI tutto funziona a mano.
+- Vocali dal telefono trascritti dal computer dell'AI, dopo la «Prova della voce» (10 frasi con misure).
+- Ollama su Windows richiede Windows 10 22H2 o più nuovo; sul Mac macOS 14 o più nuovo.
+
+NOVITÀ 2.13 — PIÙ SEMPLICE
+- Impostazioni → Azienda → «Cosa fa la vostra officina»: si spegne quello che non si fa e sparisce da menu e finestre.
+- Oggi: prima le 5 cose di adesso, il resto in «Altro». La finestra del lavoro ha le schede Lavoro, Soldi, Cantiere, Documenti e il pulsante del passo dopo.
+- Nella ricerca in alto si scrive anche cosa fare («segna pagata la fattura 12») o una domanda («quanto ho fatturato quest'anno?»).
+- Sigle spiegate e «?» che porta alla Guida; bozze delle finestre chiuse per sbaglio riproposte; errori con il rimedio.
+- Impostazioni → «Valori da confermare»: mora, ENEA, patente a crediti, 40 € in un posto solo, con chi li ha controllati.
+
+NOVITÀ 2.13 — LAVORO DI TUTTI I GIORNI
+- Nuovo preventivo da una frase scritta o dettata; misura di recinzioni e ringhiere sulla mappa (metri e pali).
+- Con l'AI (dopo la prova con documenti veri): foto e disegni delle richieste, certificati 3.1, DDT dei fornitori, attestati dei saldatori; foto «targa», «fotocellule», «prima», «dopo» controllate (solo avviso).
+- Fattura del fornitore confrontata con l'ordine; «soldi dimenticati» (ricambi e ore mai fatturati, lavori sotto costo); regole sulle richieste.
+- Cancelli: cruscotto a semaforo per amministratore, rinnovo del canone 60 giorni prima, QR sulla targa, codici di guasto del motore e app del costruttore sul telefono.
+- Telefono: «Prima di partire» (pose e visite di oggi e domani, anche senza rete), vocali nel lavoro, carico del furgone.
+- Magazzino: arrivi parziali dal DDT, furgone, «Dove è finita una colata» con PDF. Numeri: tempi per fase che scappano.
+- Preventivo industriale a scaglioni con tetto allo sconto; ordini non inviati con la scritta BOZZA; ricerche preferite con la stellina.
+- Collegamento MCP: Claude o un'altra AI sul computer possono fare domande ai numeri di FerroGest (Impostazioni → AI).
