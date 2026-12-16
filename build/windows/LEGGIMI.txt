@@ -187,6 +187,14 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14 — SITO E SOCIAL CON AUTOSOCIALMANAGER
+- Clienti e sito → Sito → AutoSocialManager: «Collega AutoSocialManager» crea un codice da incollare in
+  AutoSocialManager (attività FerroAcciaio → Gestionale). AutoSocialManager prende da solo dati dell'officina,
+  servizi, zona e i lavori consegnati con le foto pubblicabili (diventano post da approvare). Nessun dato dei clienti.
+- «Passa sito e social ad AutoSocialManager»: FerroGest tiene solo i servizi online per i clienti (modulo di
+  preventivo con le foto, preventivo online, stato del lavoro, saldo, negozio): su One.com nella cartella «clienti».
+- La finestra di FerroGest ora usa la porta 8445, così FerroGest e AutoSocialManager stanno sullo stesso computer.
+
 NOVITÀ 2.13 — INTELLIGENZA ARTIFICIALE
 - Impostazioni → AI: tre fonti nell'ordine che volete (questo computer con Ollama, il computer dell'AI dell'officina in rete, online con Gemini o un altro servizio).
 - La prima volta FerroGest propone la taglia adatta al computer (Grande, Media, Piccola o nessuna) e dice cosa si perde con ognuna.
