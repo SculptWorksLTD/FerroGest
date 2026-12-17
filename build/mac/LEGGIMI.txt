@@ -188,6 +188,10 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.1
+- «Collega il sito →» nel menu porta a Sito → AutoSocialManager, dove si collega il sito; il sito fatto da FerroGest resta
+  con «Oppure: sito fatto da FerroGest». Logo in alto a sinistra più pulito.
+
 NOVITÀ 2.14 — SITO E SOCIAL CON AUTOSOCIALMANAGER
 - Clienti e sito → Sito → AutoSocialManager: «Collega AutoSocialManager» crea un codice da incollare in
   AutoSocialManager (attività FerroAcciaio → Gestionale). AutoSocialManager prende da solo dati dell'officina,
