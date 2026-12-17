@@ -187,6 +187,10 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.3
+- FerroGest riconosce da solo il computer su cui gira e lo scrive nel registro con ogni errore e ogni pulsante che non ha fatto niente.
+- Controllo → «Copia il rapporto per l'assistenza»: computer, versione e ultimi problemi, da incollare in chat.
+
 NOVITÀ 2.14.2 — PULSANTI CHE SI VEDONO
 - Quando un pulsante lavora qualche secondo gira e in alto compare «Un momento…».
 - PDF, immagini, fogli e calendario appena fatti si aprono da soli («Aperto: nome del file»); prima si vedevano solo nella cartella.
