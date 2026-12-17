@@ -71,9 +71,10 @@ jobs:
           sudo rm -rf /Applications/FerroGest.app "$HOME/Library/Application Support/FerroGest"
       - name: Installatore Windows (NSIS)
         run: |
+          if [ -f build/FerroGest-Setup.exe ]; then cp build/FerroGest-Setup.exe out/; else
           brew install makensis >/dev/null
           W=$(mktemp -d); cp build/FerroGest-windows-amd64.exe "$W/FerroGest.exe"; cp build/windows/* "$W/"
-          (cd "$W" && makensis -V2 -DVERSION="$V" installer.nsi) && cp "$W/FerroGest-Setup.exe" out/
+          (cd "$W" && makensis -V2 -DVERSION="$V" installer.nsi) && cp "$W/FerroGest-Setup.exe" out/; fi
           cp build/FerroGest-windows-amd64.exe out/
       - name: Installatore .pkg
         run: |
