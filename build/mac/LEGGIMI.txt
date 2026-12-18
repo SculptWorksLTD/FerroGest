@@ -188,6 +188,11 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.6 — I PULSANTI CHE «NON APRIVANO NIENTE»
+- Trovato il motivo: con il doppio clic il primo clic apriva la finestra (Nuovo preventivo, LinkedIn, Comincia...)
+  e il secondo, finito sul fondo grigio, la richiudeva subito. Ora la finestra resta aperta: si chiude dal fondo
+  grigio solo con un clic vero, dopo che è comparsa. Basta comunque un clic solo.
+
 NOVITÀ 2.14.5
 - Finestre (Nuovo preventivo, LinkedIn e le altre) che compaiono anche sui Mac vecchi con Catalina.
 - Il pulsante «LinkedIn» della ricerca aziende ricarica l'elenco se non trova l'azienda, invece di non fare niente.
