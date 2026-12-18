@@ -187,6 +187,11 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.7
+- Ricerca clienti: copia tutta la pagina dei risultati di LinkedIn (Cmd/Ctrl+A, Cmd/Ctrl+C) e incollala in
+  «Aggiungi da LinkedIn»: FerroGest prende da solo tutte le aziende con il loro nome. Nella scheda LinkedIn di
+  un'azienda si incolla allo stesso modo la pagina delle persone e si spunta chi compra.
+
 NOVITÀ 2.14.6 — I PULSANTI CHE «NON APRIVANO NIENTE»
 - Trovato il motivo: con il doppio clic il primo clic apriva la finestra (Nuovo preventivo, LinkedIn, Comincia...)
   e il secondo, finito sul fondo grigio, la richiudeva subito. Ora la finestra resta aperta: si chiude dal fondo
