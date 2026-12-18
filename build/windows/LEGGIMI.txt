@@ -187,6 +187,16 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.4 — AZIENDE SOLO SU LINKEDIN, PROBLEMI CHE ARRIVANO DA SOLI
+- Ricerca clienti: le aziende si contattano solo su LinkedIn. «Trova aziende su LinkedIn» (settore e zona),
+  «Aggiungi da LinkedIn» (incolla gli indirizzi delle pagine), e per ogni azienda il pulsante «LinkedIn»:
+  pagina, persona che compra, invito, primo messaggio con la scheda PDF, secondo e ultimo messaggio, risposta,
+  preventivo. Testi pronti da copiare. In Oggi: chi seguire e quanti inviti mandare (15 al giorno).
+  Niente più telefonate, lettere e Registro delle Opposizioni.
+- I pulsanti che non fanno niente e gli errori arrivano da soli a chi sistema FerroGest (computer, versione,
+  pagina e messaggio; mai dati dei clienti). In Controllo: «Un pulsante non funziona: manda il rapporto»
+  e la casella per spegnere l'invio automatico.
+
 NOVITÀ 2.14.3
 - FerroGest riconosce da solo il computer su cui gira e lo scrive nel registro con ogni errore e ogni pulsante che non ha fatto niente.
 - Controllo → «Copia il rapporto per l'assistenza»: computer, versione e ultimi problemi, da incollare in chat.
