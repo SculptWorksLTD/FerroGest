@@ -187,6 +187,12 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.14.5
+- Finestre (Nuovo preventivo, LinkedIn e le altre) che compaiono anche sui Mac vecchi con Catalina.
+- Il pulsante «LinkedIn» della ricerca aziende ricarica l'elenco se non trova l'azienda, invece di non fare niente.
+- La finestra di FerroGest entra negli schermi da 13 pollici.
+- I problemi arrivano a chi sistema FerroGest ogni 3 minuti (prima ogni 20), con più dettagli su cosa si vede.
+
 NOVITÀ 2.14.4 — AZIENDE SOLO SU LINKEDIN, PROBLEMI CHE ARRIVANO DA SOLI
 - Ricerca clienti: le aziende si contattano solo su LinkedIn. «Trova aziende su LinkedIn» (settore e zona),
   «Aggiungi da LinkedIn» (incolla gli indirizzi delle pagine), e per ogni azienda il pulsante «LinkedIn»:
