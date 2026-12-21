@@ -187,6 +187,16 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.15.0 — MACCHINA FERMA E PERSONA ASSENTE
+- Se si ferma l'unica saldatrice (o tutte le macchine di una fase: taglio, saldatura, finitura),
+  FerroGest sposta la fine prevista dei lavori che sono a quella fase e in Oggi dice quali slittano
+  e quali vanno in ritardo. Quando segni il fermo chiede quando pensi che riparta (se non lo sai
+  conta 2 giorni lavorativi); in Oggi c'e' il pulsante «Quando riparte?» per cambiarlo.
+  Serve che in Impostazioni ogni macchina sia collegata al suo centro di lavoro.
+- Impostazioni -> Persone: tabella «Chi sa fare cosa» (taglio, saldatura MIG/TIG/elettrodo, finitura,
+  posa, lavori in quota...). Se una persona e' in ferie o malata, Oggi dice quali lavori e quali pose
+  restano scoperti nei prossimi giorni e chi puo' prenderli, con il pulsante «Dallo a…» / «Metti…».
+
 NOVITÀ 2.14.7
 - Ricerca clienti: copia tutta la pagina dei risultati di LinkedIn (Cmd/Ctrl+A, Cmd/Ctrl+C) e incollala in
   «Aggiungi da LinkedIn»: FerroGest prende da solo tutte le aziende con il loro nome. Nella scheda LinkedIn di
