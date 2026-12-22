@@ -187,6 +187,17 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
+NOVITÀ 2.17.0 — GUIDA PASSO PASSO
+- In Oggi (e in Guida -> «Guida passo passo») FerroGest propone una guida per sistemare tutto.
+  Prima fa qualche domanda (che lavori fate, quante persone, telefono in officina, fatture,
+  banca, sito e social, LinkedIn, email automatiche, quanti computer), poi mostra SOLO i passi
+  che servono, spiegati punto per punto. Menu e pulsanti delle cose che non fate spariscono.
+- «Vai» porta nel punto giusto; in alto resta una barra «Torna alla guida». Ogni passo si
+  spunta da solo appena FerroGest vede che è fatto. Copie di sicurezza e dati per le fatture
+  sono segnati come importanti.
+- AutoSocialManager ora si collega anche da Impostazioni -> AutoSocialManager (come dice la
+  guida di AutoSocialManager).
+
 NOVITÀ 2.15.0 — MACCHINA FERMA E PERSONA ASSENTE
 - Se si ferma l'unica saldatrice (o tutte le macchine di una fase: taglio, saldatura, finitura),
   FerroGest sposta la fine prevista dei lavori che sono a quella fase e in Oggi dice quali slittano
