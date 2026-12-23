@@ -188,8 +188,8 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
-NOVITÀ 2.17.2 — ICONA NUOVA
-- Icona nuova del programma: esagono giallo con FG su fondo nero, nello stile del logo FerroAcciaio
+NOVITÀ 2.17.3 — ICONA NUOVA
+- Icona nuova del programma: esagono giallo con F e G staccate su fondo nero, nello stile del logo FerroAcciaio
   (Mac, Windows, finestra, barra delle applicazioni, telefono e tablet dell'officina).
 
 NOVITÀ 2.17.0 — GUIDA PASSO PASSO
