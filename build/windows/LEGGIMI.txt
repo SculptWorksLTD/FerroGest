@@ -187,9 +187,11 @@ COSA FA (in breve)
 Le scelte su IVA, sicurezza, rifiuti e privacy il programma le PROPONE: vanno
 confermate con commercialista, RSPP e consulenti.
 
-NOVITÀ 2.17.3 — ICONA NUOVA
+NOVITÀ 2.17.4 — ICONA NUOVA
 - Icona nuova del programma: esagono giallo con F e G staccate su fondo nero, nello stile del logo FerroAcciaio
   (Mac, Windows, finestra, barra delle applicazioni, telefono e tablet dell'officina).
+- Con l'aggiornamento automatico l'icona si cambia da sola al primo avvio (sul Mac il Dock
+  sparisce e ricompare un attimo).
 
 NOVITÀ 2.17.0 — GUIDA PASSO PASSO
 - In Oggi (e in Guida -> «Guida passo passo») FerroGest propone una guida per sistemare tutto.
